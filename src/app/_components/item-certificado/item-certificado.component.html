@@ -1,0 +1,9 @@
+<div class="card custom-card p-3">
+    <div class="d-flex justify-content-between align-items-center">
+        <div>
+            <div class="fw-bold nome-aluno"> {{ nomeAluno }} </div>
+            <small class="small-date"> Gerado em {{ dtEmissao }} </small>
+        </div>
+        <app-secondary-button textoBtn="Ver" (click)="redirectCertificate()"></app-secondary-button>
+    </div>
+</div>

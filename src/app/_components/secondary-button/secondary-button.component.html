@@ -1,0 +1,6 @@
+<button [ngStyle]="disabled ? {'opacity': '0.5'} : {}" [disabled]="disabled" class="custom-button">
+    @if(phClass){
+        <i class="{{ phClass }}"></i> 
+    }
+    {{ textoBtn }}
+</button>

@@ -1,0 +1,32 @@
+<div class="d-flex flex-column align-items-center">
+    <div class="d-flex justify-content-between align-items-center menu-certificado">
+        <div routerLink="/" class="d-flex align-items-center btn-voltar">
+            <i class="ph ph-arrow-left"></i>
+            <p class="m-0"> Voltar </p>
+        </div>
+        <app-secondary-button (click)="donwloadCertificado()" phClass="ph ph-download-simple" textoBtn="Download"></app-secondary-button>
+    </div>
+
+    @if(certificado){
+    <div #certificadoContainer class="certificado d-flex justify-content-center align-items-center">
+        <img src="certificate/certificate_ribbon.png" alt="Icone medalha" class="icone-medalha z-1" />
+        <div class="conteudo-certificado">
+            <img src="certificate/certificate_signature.svg" alt="Assinatura" class="assinatura z-1" />
+            <div class="info-certificado">
+                <div class="title-certificado">
+                    <h1>CERTIFICADO DE CONCLUSÃO</h1>
+                    <p>Este certificado comprova que</p>
+                </div>
+                <p class="nome-aluno"> {{ certificado.nome }} </p>
+                <div class="lista-atividade">
+                    <p class="mb-4"> Concluiu com sucesso as seguintes atividades: </p>
+                    <p class="atividade"> {{ certificado.atividades.join(', ') }} </p>
+                </div>
+            </div>
+            <p class="dt-emissao"> Emitido em {{ certificado.dtEmissao }} </p>
+        </div>
+        
+    </div>
+    }
+
+</div>
